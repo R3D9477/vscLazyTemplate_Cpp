@@ -7,7 +7,7 @@ USER root
 RUN passwd --delete root
 
 RUN apt update -y
-RUN apt install lsb-release ninja-build wget make build-essential software-properties-common gnupg git sudo nano valgrind pkg-config -y
+RUN apt install lsb-release ninja-build wget make build-essential gnupg git sudo nano valgrind pkg-config -y
 
 # -------------------------------------------------------------------------------------------
 # -------------------------------------------------------------------------------------------
