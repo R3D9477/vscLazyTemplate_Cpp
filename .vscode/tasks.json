@@ -144,7 +144,7 @@
         // User tasks: CppRunCurrentFile
         {
             "label": "$(rocket) CppRunCurrentFile: Run/Debug",
-            "command": "${command:launches.CppRunCurrentFile_Debug}",
+            "command": "echo ${command:launches.CppRunCurrentFile_Debug}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -280,7 +280,7 @@
         {
             "label": "Valgrind: Show Callgrind Report (opened terminal for failure case)",
             "hide": true,
-            "command": "${command:multiCommand.close_current_editor_tab}",
+            "command": "echo ${command:multiCommand.close_current_editor_tab}",
             "dependsOrder": "sequence",
             "dependsOn": [
                 "VSCode Utility: Focus on First Group",
@@ -330,7 +330,7 @@
         {
             "label": "Project: Select a Kit",
             "hide": true,
-            "command": "${command:multiCommand.cmake_buildKit}",
+            "command": "echo ${command:multiCommand.cmake_buildKit}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -681,7 +681,7 @@
         {
             "label": "LiveProcMon: Terminate Generator",
             "hide": true,
-            "command": "${input:terminateLiveProcMonGeneratorTask}",
+            "command": "echo ${input:terminateLiveProcMonGeneratorTask}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -692,7 +692,7 @@
         {
             "label": "LiveProcMon: Terminate Server",
             "hide": true,
-            "command": "${input:terminateLiveProcMonServerTask}",
+            "command": "echo ${input:terminateLiveProcMonServerTask}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -703,7 +703,7 @@
         {
             "label": "LiveProcMon: Open WebPage",
             "hide": true,
-            "command": "${input:openLiveProcMonInSimpleBrowser}",
+            "command": "echo ${input:openLiveProcMonInSimpleBrowser}",
             "args": [
                 "${config:LiveProcMon.port}"
             ],
@@ -805,7 +805,7 @@
         {
             "label": "VSCode Utility: Split Editor",
             "hide": true,
-            "command": "${command:workbench.action.splitEditor}",
+            "command": "echo ${command:workbench.action.splitEditor}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -816,7 +816,7 @@
         {
             "label": "VSCode Utility: Focus on First Group",
             "hide": true,
-            "command": "${command:workbench.action.focusFirstEditorGroup}",
+            "command": "echo ${command:workbench.action.focusFirstEditorGroup}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -899,7 +899,7 @@
         {
             "label": "VSCode Utility: Scroll at the First Line",
             "hide": true,
-            "command": "${command:cursorTop}",
+            "command": "echo ${command:cursorTop}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -910,7 +910,7 @@
         {
             "label": "VSCode Utility: Scroll at the Last Line",
             "hide": true,
-            "command": "${command:cursorBottom}",
+            "command": "echo ${command:cursorBottom}",
             "problemMatcher": {
                 "base": "$gcc",
                 "fileLocation": [
@@ -921,14 +921,14 @@
         {
             "label": "VSCode Utility: Toggle Terminal Twice",
             "hide": true,
-            "command": "${command:workbench.action.terminal.toggleTerminal}",
+            "command": "echo ${command:workbench.action.terminal.toggleTerminal}",
             "dependsOn": "VSCode Utility: Toggle Terminal",
             "problemMatcher": []
         },
         {
             "label": "VSCode Utility: Toggle Terminal",
             "hide": true,
-            "command": "${command:workbench.action.terminal.toggleTerminal}",
+            "command": "echo ${command:workbench.action.terminal.toggleTerminal}",
             "problemMatcher": []
         }
     ],
@@ -936,7 +936,7 @@
         {
             "id": "openLiveProcMonInSimpleBrowser",
             "type": "command",
-            "command": "simpleBrowser.show",
+            "command": "simpleBrowser.api.open",
             "args": [
                 "http://localhost:10001"
             ]
