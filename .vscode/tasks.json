@@ -6,9 +6,7 @@
             "label": "$(package) C++ Project: Build",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -24,9 +22,7 @@
             "label": "$(package) C++ Project: Rebuild",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -42,9 +38,7 @@
             "label": "$(package) C++ Project: Configure and Install Packages",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -61,9 +55,7 @@
             "label": "$(clear-all) C++ Project: Clean",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -75,9 +67,7 @@
             "label": "$(report) Valgrind: Show Memcheck Report",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -89,9 +79,7 @@
             "label": "$(report) Valgrind: Show Cachegrind Report",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -103,9 +91,7 @@
             "label": "$(report) Valgrind: Show Callgrind Report",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -117,9 +103,7 @@
             "label": "$(telescope) LiveProcMon: Start Monitoring",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -131,9 +115,7 @@
             "label": "$(stop) LiveProcMon: Stop Monitoring",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": [
@@ -147,9 +129,7 @@
             "command": "echo ${command:launches.CppRunCurrentFile_Debug}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
         },
         // User tasks: CMake
@@ -163,9 +143,7 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "dependsOrder": "sequence",
             "dependsOn": "Package Manager: Install",
@@ -189,9 +167,7 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "group": {
                 "kind": "build",
@@ -210,9 +186,7 @@
             "dependsOn": "Project: Configure and Install Packages (opened terminal for failure case)",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "group": {
                 "kind": "build",
@@ -235,10 +209,8 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // User tasks: Valgrind
         {
@@ -254,10 +226,8 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Show Cachegrind Report (opened terminal for failure case)",
@@ -272,10 +242,8 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Show Callgrind Report (opened terminal for failure case)",
@@ -289,10 +257,8 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // User tasks: LiveProcMon
         {
@@ -306,10 +272,8 @@
             "dependsOrder": "parallel",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "LiveProcMon: Stop Monitoring (opened terminal for failure case)",
@@ -321,10 +285,8 @@
             "dependsOrder": "parallel",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Service tasks: CMake
         {
@@ -333,10 +295,8 @@
             "command": "echo ${command:multiCommand.cmake_buildKit}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Servicce tasks: CppRunCurrentFile
         {
@@ -358,9 +318,7 @@
             "dependsOrder": "sequence",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
+                "fileLocation": "absolute"
             },
             "presentation": {
                 "clear": true
@@ -369,6 +327,7 @@
         {
             "label": "CppRunCurrentFile: Create Build Directory",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "mkdir",
                 "args": [
@@ -378,10 +337,8 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Service tasks: Package manager
         {
@@ -394,10 +351,8 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Service tasks: Conan
         {
@@ -415,14 +370,13 @@
             "dependsOn": "Conan: Setup",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Conan: Setup",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "cp",
                 "args": [
@@ -434,10 +388,8 @@
             "dependsOn": "VSCode Utility: Create Build Directory",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Service tasks: vcpkg
         {
@@ -453,10 +405,8 @@
             "dependsOn": "VSCode Utility: Create Build Directory",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Service tasks: Valgrind
         {
@@ -471,10 +421,8 @@
             "dependsOn": "Valgrind: Make Memcheck Report",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Open Callgrind Report File",
@@ -488,10 +436,8 @@
             "dependsOn": "Valgrind: Convert Callgrind Report To Chart",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Open Cachegrind Report File",
@@ -507,14 +453,13 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Annotate Cachegrind Report",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "bash",
                 "args": [
@@ -526,10 +471,8 @@
             "dependsOn": "Valgrind: Make Cachegrind Report",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Convert Callgrind Report To Chart",
@@ -544,10 +487,8 @@
             "dependsOn": "Valgrind: Make Callgrind Report",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Make Memcheck Report",
@@ -572,10 +513,8 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Make Callgrind Report",
@@ -598,10 +537,8 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Make Cachegrind Report",
@@ -619,14 +556,13 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Clean Memcheck",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "rm",
                 "args": [
@@ -636,14 +572,13 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Clean Callgrind",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "rm",
                 "args": [
@@ -655,14 +590,13 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "Valgrind: Clean Cachegrind",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "rm",
                 "args": [
@@ -672,10 +606,8 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Service tasks: LiveProcMon
         {
@@ -684,10 +616,8 @@
             "command": "echo ${input:terminateLiveProcMonGeneratorTask}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "LiveProcMon: Terminate Server",
@@ -695,10 +625,8 @@
             "command": "echo ${input:terminateLiveProcMonServerTask}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "LiveProcMon: Open WebPage",
@@ -715,10 +643,8 @@
             "dependsOrder": "sequence",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "LiveProcMon: Run Generator",
@@ -744,10 +670,8 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "LiveProcMon: Run Server",
@@ -763,15 +687,14 @@
             ],
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         // Service tasks: Utilities
         {
             "label": "VSCode Utility: Create Build Directory",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "mkdir",
                 "args": [
@@ -781,14 +704,13 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: Wait for Report File",
             "hide": true,
+            "command": "",
             "linux": {
                 "command": "sleep",
                 "args": [
@@ -797,10 +719,8 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: Split Editor",
@@ -808,10 +728,8 @@
             "command": "echo ${command:workbench.action.splitEditor}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: Focus on First Group",
@@ -819,15 +737,14 @@
             "command": "echo ${command:workbench.action.focusFirstEditorGroup}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: If devcontainer Folder Exists",
             "hide": true,
             "type": "shell",
+            "command": "",
             "linux": {
                 "command": "bash",
                 "args": [
@@ -837,15 +754,14 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: If devcontainer Folder does NOT Exist",
             "hide": true,
             "type": "shell",
+            "command": "",
             "linux": {
                 "command": "bash",
                 "args": [
@@ -855,15 +771,14 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: If build Folder Exists",
             "hide": true,
             "type": "shell",
+            "command": "",
             "linux": {
                 "command": "bash",
                 "args": [
@@ -873,15 +788,14 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: If build Folder does NOT Exist",
             "hide": true,
             "type": "shell",
+            "command": "",
             "linux": {
                 "command": "bash",
                 "args": [
@@ -891,10 +805,8 @@
             },
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: Scroll at the First Line",
@@ -902,10 +814,8 @@
             "command": "echo ${command:cursorTop}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: Scroll at the Last Line",
@@ -913,10 +823,8 @@
             "command": "echo ${command:cursorBottom}",
             "problemMatcher": {
                 "base": "$gcc",
-                "fileLocation": [
-                    "absolute"
-                ]
-            }
+                "fileLocation": "absolute"
+            },
         },
         {
             "label": "VSCode Utility: Toggle Terminal Twice",
