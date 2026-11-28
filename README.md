@@ -9,8 +9,8 @@ Template of C++ project with config to make a VSCode be IDE-like with set of use
 * configured to run as on host, as inside [Docker](.devcontainer/Dockerfile_debian_clang-19)
 * uses `CMake` to manage the project
 * configured to work with package managers (automatically downloads and sets packages during project configuration)
-  * by default uses vcpkg and `vcpkg.json` (should be defined environment variable `VCPKG_ROOT`)
-  * can use Conan and `conanfile.txt` (should NOT be defined environment variable `VCPKG_ROOT`)
+  * by default uses vcpkg and `vcpkg.json` (should be defined environment variable [VCPKG_ROOT](./.devcontainer/Dockerfile_debian_clang-19#L88))
+  * can use Conan and `conanfile.txt` (should NOT be defined environment variable [VCPKG_ROOT](./.devcontainer/Dockerfile_debian_clang-19#L88))
 * easy to make and show `Valgrind` reports
   * Memcheck
   * Cachegrind
